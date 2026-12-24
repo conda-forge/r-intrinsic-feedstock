@@ -3,7 +3,7 @@
 
 package:
   name: r-intrinsic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ae9d54e1617a30d7ad79d042cf9cfc89d8d90d6ddce3412096bac63bfafe67eb
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win]
   rpaths:
     - lib/R/lib/
